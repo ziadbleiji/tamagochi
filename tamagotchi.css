@@ -1,0 +1,105 @@
+body {
+    background-color: #2b2b2b;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    font-family: monospace;
+}
+
+#gameboy {
+    background-color: #cfcfcf;
+    width: 360px;
+    padding: 20px;
+    border-radius: 25px;
+}
+
+#screen {
+    background-color: #9bbc0f;
+    border: 6px solid #306230;
+    padding: 15px;
+    text-align: center;
+    position: relative;
+}
+
+#tamaImage {
+    width: 200px;
+    transition: opacity 0.6s ease;
+}
+
+.fade-out {
+    opacity: 0;
+}
+
+p {
+    margin: 4px 0;
+    font-size: 12px;
+    color: #1f2f0f;
+}
+
+#stats {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 10px;
+}
+
+.bar {
+    width: 20px;
+    height: 60px;
+    border: 2px solid #1f2f0f;
+    background-color: #306230;
+    display: flex;
+    align-items: flex-end;
+}
+
+.fill {
+    width: 100%;
+    height: 100%;
+    background-color: #0f380f;
+    transition: height 0.3s linear;
+}
+
+#acties {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 20px;
+}
+
+#acties button {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    background-color: #555;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+
+#gameOver {
+    display: none;
+    position: absolute;
+    inset: 0;
+    background-color: rgba(155, 188, 15, 0.95);
+    z-index: 5;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+#gameOver p {
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+#resetKnop {
+    padding: 6px 14px;
+    background-color: #555;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+

@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="nl">
+<head>
+    <meta charset="utf-8">
+    <title>Tamagotchi Gameboy</title>
+    <link rel="stylesheet" href="Tamagotchi.css">
+    <script src="Tamagotchi.js" defer></script>
+</head>
+<body>
+
+<div id="gameboy">
+
+    <div id="screen">
+
+        <div id="gameOver">
+            <p>GAME OVER</p>
+            <button id="resetKnop">TRY AGAIN</button>
+        </div>
+
+        <img id="tamaImage" src="leeuw.png">
+
+        <p>HONGER: <span id="honger">100</span></p>
+        <p>SLAAP: <span id="slaap">100</span></p>
+        <p>GELUK: <span id="geluk">100</span></p>
+
+        <div id="stats">
+            <div class="bar"><div id="hongerBar" class="fill"></div></div>
+            <div class="bar"><div id="slaapBar" class="fill"></div></div>
+            <div class="bar"><div id="gelukBar" class="fill"></div></div>
+        </div>
+
+    </div>
+
+    <div id="acties">
+        <button id="voerKnop">VOER</button>
+        <button id="slaapKnop">SLAAP</button>
+        <button id="speelKnop">SPEEL</button>
+    </div>
+
+</div>
+
+<audio id="eatSound" src="eat-323883.mp3"></audio>
+<audio id="actionSound" src="happy-message-ping-351298.mp3"></audio>
+<audio id="deadSound" src="dead-8bit-41400.mp3"></audio>
+
+</body>
+</html>
+
+
+
+
